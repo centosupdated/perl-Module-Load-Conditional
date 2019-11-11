@@ -1,6 +1,6 @@
 Name:           perl-Module-Load-Conditional
 Version:        0.68
-Release:        395%{?dist}
+Release:        396%{?dist}
 Summary:        Looking up module information and loading at run-time
 License:        GPL+ or Artistic
 URL:            http://search.cpan.org/dist/Module-Load-Conditional/
@@ -68,6 +68,9 @@ make test
 %{_mandir}/man3/Module::Load::Conditional.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.68-396
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Feb 08 2018 Fedora Release Engineering <releng@fedoraproject.org> - 0.68-395
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
